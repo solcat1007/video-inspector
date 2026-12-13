@@ -1,4 +1,10 @@
 # VideoInspector
+
+[![CI](https://github.com/solcat1007/video-inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/solcat1007/video-inspector/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 > 视频编码参数解析工具（v2.0）
 
 ## 功能
